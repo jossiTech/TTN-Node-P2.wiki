@@ -1,42 +1,37 @@
 # Introduction
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2.JPG)
-
 I have built a TTN-Node bringing 4x 1-Wire-Channels to screw-terminals. I personally connect 4x 18B20 Temperature-sensors to visualize the diffrent temperatures of my heating system, i messure the inlet temperature, the return temperature, the temperatur oft the hot water tank and the outside temperature.
 
 There is also a connector to plug in a cheap DHT11-Sensor, so you can measure the humidity (and temperature of course) near to the enclosure.
 
-I don´t want this on a breadboard so i have designed a little PCB that fits in a suitable enclosure. You can find an use the EAGLE-Files here (LINK). 
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2.JPG)
+
+I don´t want this on a breadboard so i have designed a little PCB that fits in a suitable enclosure as you can see on the picture. You can find the EAGLE-Files [here.](https://github.com/jossiTech/TTN-Node-P2/tree/master/Eagle-Files) 
 
 The Node consist of a Arduino Pro Micro (3.3V) and a RFM95W Radio to communicate with „The Things Network.“ The RFM95W-Radio-Model use 3.3 Volt, so when using the 3.3 Volt Version of the Arduino Pro Micro no level shifting is necessary.
  
- You can find the EAGLE-Files with the PCB design here (LINK). You find the fitting enclosure by searching for "strabubox MUGE45"
-I have ordered a few PCBs from eurocircuits.com (LINK) and a few sets of componentes of my favorite distributer in China. If you´re interested in the PCB or the PCB with the components and the enclosure you can find it here (LINK) at Tindie.
+You find the suitable enclosure for the PCB by searching for "strabubox 524"
+I have ordered a few PCBs from [Eurocircuits](https://www.eurocircuits.com/) and a few sets of componentes of my favorite chinese distributer. If you´re interested in the PCB or the PCB with the components and the enclosure you can find it (later, at the End of March) on [Tindie.](https://www.tindie.com/stores/jossitech/)
 
-Here (LINK) you can find the sketch that work fine for the board, feel free to use and modify it for your needs.
+[Here](https://github.com/jossiTech/TTN-Node-P2/tree/work/code) you can find the sketch that work fine for the board, feel free to use and modify it for your needs.
 
-I descirbed HERE a straightforward way to visualize the 4 Temperatures on Cayenne: LINK
+I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an the Humidity on Cayenne.
 
 
-## Required-hardware
+# Required-hardware
 
-a)	Build on a Breadboard
--	Breadboard
--	Arduino Pro Micro 3.3V (Link Quelle)
--	RFM95W 
+## Build on a Breadboard
+* Breadboard
+* Arduino Pro Micro 3.3V (Link Quelle)
+* RFM95W 
+
+
+## Build with PCB
+* Arduino Pro Micro 3.3V (Link Quelle)
+* RFM95W  
+* Antenna with SMA-Connector
+* Enclusre strabubox MUGE54
 -	…
-
-
-b)	Build with PCB
--	Arduino Pro Micro 3.3V (Link Quelle)
--	RFM95W  
--	Antenna with SMA-Connector
--	enclusre strabubox MUGE54
--	…
-
-
-
-You can find the PCB only or the PCB with the components and the enclosure also on tindie…(LINK)
 
 
 # Build it
