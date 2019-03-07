@@ -1,3 +1,5 @@
+(#Temperatur #Humidity #1 Wire #Arduino Pro Micro 3.3V #RFM95W)
+
 # Introduction
 
 I have built a TTN-Node bringing 4x 1-Wire-Channels to screw-terminals. I personally connect 4x 18B20 Temperature-sensors to visualize the diffrent temperatures of my heating system, i messure the inlet temperature, the return temperature, the temperatur oft the hot water tank and the outside temperature.
@@ -18,7 +20,7 @@ I have ordered a few PCBs from [Eurocircuits](https://www.eurocircuits.com/) and
 I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an the Humidity on Cayenne.
 
 
-# Required-hardware
+# Required-hardware (TBD)
 
 ## Build on a Breadboard
 * Breadboard
@@ -26,7 +28,7 @@ I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an
 * RFM95W 
 
 
-## Build with PCB
+## Build with PCB (TBD)
 * Arduino Pro Micro 3.3V (Link Quelle)
 * RFM95W  
 * Antenna with SMA-Connector
@@ -34,7 +36,7 @@ I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an
 -	…
 
 
-# Build it
+# Build it (TBD)
 
 If you use a breadboard make the following connections:
 
@@ -63,7 +65,7 @@ If you use the PCB then simple solder the components on the right position oft h
 Please note: You will find an area on the board with is labeld as optional. This can be used to connect a Relais with a transistor as a driver. If you use this, the Relais is triggered with the Port A1 of the Arduino.
 
 
-# Connect the Sensors
+# Connect the Sensors (TBD)
 
 On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 connectors are available for connect 4 1-Wire-Busses. Because of the identification of the diffrent sensors it might be a good idea to connect only one Device to each bus, in most cases the possibility to connct 4 devices is enough.
 
@@ -73,13 +75,13 @@ Breadboard:
 If you connect the wires direct to a breadboard, connect the DATA-PINS to A3, A4, A7 and A8. The provided sketch expect the sensors on this pins. Please spend the used DATA-Pins a 4.7k Resistor to VCC. (see Shematic LINK)
 
 
-# Configure TTN
+# Configure TTN (TBD)
 DEVEUI…
 Cayenne LPP Format und Integration
 OTAA
 
 
-Transfer the Arduino Sketch
+# Transfer the Arduino Sketch (TBD)
 
 Here you can find a working Arduino Sketch (LINK). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
 -	Aufzählen….
@@ -89,7 +91,7 @@ Please replace the DEVEUI, …. with your specific values. You find them on the 
 The USB-Typ-B Connector on the PCB-Board only supplies the cuircuit with power. So for uploading the sketch please disconnect the Typ-B-Connector and only connect your PC to the Micro-USB-Connector on the Arduino Pro Micro.
 
 
-# Visualize in cayenne
+# Visualize in cayenne (TBD)
 
 Of course you need a account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device. 
 Steps for register:
@@ -101,7 +103,7 @@ Klick ….
 Then be patient. If the first Data drops in, the fields get visible and the values refresh.
 
 
-Ausblick: NodeRed, Influx, Grafana
+# NodeRed, Influx, Grafana (TBD)
 
 Another very nice alternative is to use NodeRed, InfluxDB and Grafana to visualize your Data. Here is a screenshoot of Grafana.
 
