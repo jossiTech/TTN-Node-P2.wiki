@@ -40,22 +40,45 @@ I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an
 
 If you use a breadboard make the following connections:
 
-RFM95W	Arduino Pro Micro 3.3V
-DIO0	D2
-DIO1	D6
-DEO2	D7
-NSS	D10
-SCK	SCK (ISCP) 15
-MOSI	MOSI (ISCP) 16
-MISO	MISO (ISCP) 14
 
-Bild von RFM95W und ARduino 
+***
+
+****RFM95W	==>	Arduino Pro Micro 3.3V****
+
+DIO0	==>	D2
+
+DIO1	==>	D6
+
+DEO2	==>	D7
+
+NSS	==>	D10
+
+SCK	==>	SCK (ISCP) 15
+
+MOSI	==>	MOSI (ISCP) 16
+
+MISO	==>	MISO (ISCP) 14
+
+***
+> 
 
 If you connect the components in this way the LMIC-Part in the Arduino-Sketch should be like this :
 
-EINFÜGEN aus ONENOTE
 
-<Bild von Breadboard>
+         const lmic_pinmap lmic_pins = {
+
+           .nss = 10,
+
+           .rxtx = LMIC_UNUSED_PIN,
+
+           .rst = 9,
+
+           .dio = {2, 6, 7},};
+
+
+        static osjob_t sendjob;
+
+
 
 
 If you use the PCB then simple solder the components on the right position oft he board. The positions are labeled, it is not difficult.
