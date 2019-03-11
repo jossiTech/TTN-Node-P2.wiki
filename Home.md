@@ -1,8 +1,10 @@
-(#Temperatur #Humidity #1 Wire #Arduino Pro Micro 3.3V #RFM95W)
+(#Temperatur #Humidity #1 Wire Busses #Arduino Pro Micro 3.3V #RFM95W)
+
+### Transfer Sensordata from 4x1-Wire Sensors (e.g. Tempsensor 18B20) to The Things Network, Cayenne or Grafana
 
 # Introduction
 
-I have built a TTN-Node bringing 4x 1-Wire-Channels to screw-terminals. I personally connect 4x 18B20 Temperature-sensors to visualize the diffrent temperatures of my heating system, i messure the inlet temperature, the return temperature, the temperatur oft the hot water tank and the outside temperature.
+I have built a TTN-Node bringing 4x 1-Wire-Channels to screw-terminals. I personally connect 4x 18B20 Temperature-sensors to visualize the diffrent temperatures of my heating system, i messure the inlet temperature, the return temperature, the temperatur oft the hot water tank, the outside temperature and the humidity in the heating room.
 
 There is also a connector to plug in a cheap DHT11-Sensor, so you can measure the humidity (and temperature of course) near to the enclosure.
 
