@@ -84,7 +84,7 @@ If you connect the components in this way the LMIC-Part in the Arduino-Sketch sh
 from DHT11 to Arduino VCC.
 
 
-# Using PCB
+# Using a PCB
 
 ## Required:
 * Ready to solder PCB (LINK TINDIE)
@@ -103,21 +103,12 @@ Please note: You will find an area on the board with is labeld as optional. This
 
 # Connect the Sensors (TBD)
 
-On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 connectors are available for connect 4 1-Wire-Busses. Because of the identification of the diffrent sensors it might be a good idea to connect only one Device to each bus, in most cases the possibility to connct 4 devices is enough.
+On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 connectors are available for connect 4 1-Wire-Busses. Because of the identification of the diffrent sensors it might be a good idea to connect only one Device to each bus, in most cases the possibility to connect 4 devices is enough.
 
 18B20-Temperature-Devices are available with 1-3 meters of connection cable. Typically they have 3 wires: VCC, GND and DATA. On the PCB the connectors have labels, so it is easy to connect.
 
 Breadboard:
 If you connect the wires direct to a breadboard, connect the DATA-PINS to A3, A4, A7 and A8. The provided sketch expect the sensors on this pins. Please spend the used DATA-Pins a 4.7k Resistor to VCC. (see Shematic LINK)
-
-
-
-
-# Configure TTN (TBD)
-DEVEUI…
-Cayenne LPP Format und Integration
-OTAA
-
 
 # The Arduino Sketch (TBD)
 
@@ -127,6 +118,11 @@ Here you can find a working Arduino Sketch (LINK). You should verify that you ha
 Please replace the DEVEUI, …. with your specific values. You find them on the Settings-Page for the Device in the TTN-Console.
 
 The USB-Typ-B Connector on the PCB-Board only supplies the cuircuit with power. So for uploading the sketch please disconnect the Typ-B-Connector and only connect your PC to the Micro-USB-Connector on the Arduino Pro Micro.
+
+# Configure TTN (TBD)
+DEVEUI…
+Cayenne LPP Format und Integration
+OTAA
 
 
 # Visualize in cayenne (TBD)
@@ -145,8 +141,8 @@ Then be patient. If the first Data drops in, the fields get visible and the valu
 
 Another very nice alternative is to use NodeRed, InfluxDB and Grafana to visualize your Data. Here is a screenshoot of Grafana.
 
-This Link shows an example of a Grafana Dahboard monitoring 4 diffrent Temperature Values an a humidity value.
+This Link shows an example of a Grafana Dahboard monitoring 4 diffrent Temperatures and the humidity.
 
-I have install Node Red, InfluxDB and Grafana in Docker Containers. 
-Please give me a hint, if you´re interest in a Lab Story how to configure this….
+To achieve this I have install Node Red, InfluxDB and Grafana in Docker Containers. 
+Please give me a hint, if you´re interest in a Lab Story how to realize this….
 
