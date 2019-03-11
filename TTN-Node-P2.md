@@ -20,47 +20,40 @@ I have ordered a few PCBs from [Eurocircuits](https://www.eurocircuits.com/) and
 I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an the Humidity on Cayenne.
 
 
-# Required-hardware (TBD)
 
-## Build on a Breadboard
+
+# Build it with a breadboard
+
+## Required:
 * Breadboard
 * Arduino Pro Micro 3.3V (Link Quelle)
-* RFM95W 
-
-
-## Build with PCB (TBD)
-* Arduino Pro Micro 3.3V (Link Quelle)
-* RFM95W  
-* Antenna with SMA-Connector
-* Enclusre strabubox MUGE54
--	…
-
-
-# Build it (TBD)
+* RFM95W with soldered wires (RFM95W don‘t fit basically on a breadboard)
+* Anntenna soldered on RFM95W (don‘t power up without connnected antenna.
+* One or more 18B20 Temperature-Sensors
+* 4.7k Resistor für each Sensor (connect DATA with VCC)
+* Suitable 5V Power Supply
 
 If you use a breadboard make the following connections:
 
 
-***
+        RFM95W	==>	Arduino Pro Micro 3.3V
+        =========================================
 
-****RFM95W	==>	Arduino Pro Micro 3.3V****
+        DIO0	==>	D2
 
-DIO0	==>	D2
+        DIO1	==>	D6
 
-DIO1	==>	D6
+        DEO2	==>	D7
 
-DEO2	==>	D7
+        NSS	==>	D10
 
-NSS	==>	D10
+        SCK	==>	SCK (ISCP) 15
 
-SCK	==>	SCK (ISCP) 15
+        MOSI	==>	MOSI (ISCP) 16
 
-MOSI	==>	MOSI (ISCP) 16
+        MISO	==>	MISO (ISCP) 14
 
-MISO	==>	MISO (ISCP) 14
 
-***
-> 
 
 If you connect the components in this way the LMIC-Part in the Arduino-Sketch should be like this :
 
@@ -79,9 +72,27 @@ If you connect the components in this way the LMIC-Part in the Arduino-Sketch sh
         static osjob_t sendjob;
 
 
+* Connect the VCC-Pins from the Sensors to the VCC-PIN from the • Arduino Pro Micro.
+* Connect GND from the Sensors to GND from the Arduino
+* Connect DATA Temp1 to Arduino A3
+* Connect DATA Temp2 to Arduino A4
+* Connect DATA TEMP3 to Arduino A8
+* Connect DATA Temp4 to Arduino A9
+* Optional connect the DATA-PIN from a DHT11 to Arduino A0, GND to GND and VCC
+from DHT11 to Arduino VCC.
 
 
-If you use the PCB then simple solder the components on the right position oft he board. The positions are labeled, it is not difficult.
+# Using PCB
+
+## Required:
+* Ready to solder PCB (LINK TINDIE)
+* Arduino Pro Micro 3.3V (Link Quelle)
+* RFM95W
+* Antenna with SMA-Connector
+* Enclosure strabubox 154
+
+Simple solder the components on the right position of the board.
+The positions are labeled, it is not difficult.
 
 <BILD von bestücktem PCB>
 
@@ -98,13 +109,15 @@ Breadboard:
 If you connect the wires direct to a breadboard, connect the DATA-PINS to A3, A4, A7 and A8. The provided sketch expect the sensors on this pins. Please spend the used DATA-Pins a 4.7k Resistor to VCC. (see Shematic LINK)
 
 
+
+
 # Configure TTN (TBD)
 DEVEUI…
 Cayenne LPP Format und Integration
 OTAA
 
 
-# Transfer the Arduino Sketch (TBD)
+# The Arduino Sketch (TBD)
 
 Here you can find a working Arduino Sketch (LINK). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
 -	Aufzählen….
