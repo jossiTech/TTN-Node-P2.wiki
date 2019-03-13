@@ -39,7 +39,7 @@ I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an
 * 4.7k Resistor für each Sensor (connect DATA with VCC)
 * Suitable 5V Power Supply
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/breadboardJPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/breadboard.JPG)
 
 If you use a breadboard make the following connections:
 
