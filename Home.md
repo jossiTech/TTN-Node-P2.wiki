@@ -47,9 +47,9 @@ If you use a breadboard make the following connections:
 
         DEO2	==>	D7
 
-        NSS	 ==>	D10
+        NSS		==>	D10
 
-        SCK	 ==>	SCK (ISCP) 15
+        SCK		==>	SCK (ISCP) 15
 
         MOSI	==>	MOSI (ISCP) 16
 
