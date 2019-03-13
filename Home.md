@@ -101,7 +101,7 @@ The positions are labeled, it is not difficult.
 Please note: You will find an area on the board with is labeld as optional. This can be used to connect a Relais with a transistor as a driver. If you use this, the Relais is triggered with the Port A1 of the Arduino.
 
 
-# Connect the Sensors (TBD)
+# Connect the Sensors
 
 On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 connectors are available for connect 4 1-Wire-Busses. Because of the identification of the diffrent sensors it might be a good idea to connect only one Device to each bus, in most cases the possibility to connect 4 devices is enough.
 
@@ -110,7 +110,7 @@ On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 
 Breadboard:
 If you connect the wires direct to a breadboard, connect the DATA-PINS to A3, A4, A7 and A8. The provided sketch expect the sensors on this pins. Please spend the used DATA-Pins a 4.7k Resistor to VCC. (see Shematic LINK)
 
-# Configure TTN (TBD)
+# Configure TTN
 I presume you have a valid account in  "The Things Network." 
 * Login and go to https://console.thethingsnetwork.org/applications 
 * click add application.
@@ -139,7 +139,7 @@ I presume you have a valid account in  "The Things Network."
 * Device EUI and APP KEY will generated automatically
 * click "register"
 
-# The Arduino Sketch (TBD)
+# The Arduino Sketch
 
 Here you can find a working Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node-P2/blob/work/code/JossiTec-P2_DHT11_v1.ino)). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
 * lmic.h
@@ -169,7 +169,7 @@ Klick ….
 Then be patient. If the first Data drops in, the fields get visible and the values refresh.
 
 
-# NodeRed, Influx, Grafana (TBD)
+# NodeRed, Influx, Grafana
 
 Another ****very nice**** alternative is to use NodeRed, InfluxDB and Grafana to visualize your Data. Here is a screenshoot of Grafana.
 
