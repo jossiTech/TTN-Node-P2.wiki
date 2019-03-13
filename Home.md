@@ -160,11 +160,20 @@ The USB-Typ-B Connector on the PCB-Board only supplies the cuircuit with power. 
 # Visualize in cayenne (TBD)
 
 Of course you need a account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device. 
-Steps for register:
-Klick ….
-….
-…
-<Bilder>
+Steps for register you device
+
+* click "Add new..."
+* Choose "Device/Widget"
+* Choose "LoRa"
+* Choose "The Things Network"
+* Choose "Cayenne LPP"
+ 
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/Cayenne_settings.JPG)
+
+In the settings page..
+* choose an name for the device
+* Give the DeviceEUI (you find it in the TTN-Console under the Device overview)
+* Click "Add Device" 
 
 Then be patient. If the first Data drops in, the fields get visible and the values refresh.
 
