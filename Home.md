@@ -177,6 +177,7 @@ In the settings page..
 
 Then be patient. If the first Data drops in, the fields get visible and the values refresh.
 
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/Cayenne_example.JPG)
 
 # NodeRed, Influx, Grafana
 
