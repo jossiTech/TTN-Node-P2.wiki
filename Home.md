@@ -100,7 +100,7 @@ from DHT11 to Arduino VCC.
 Simple solder the components on the right position of the board.
 The positions are labeled, it is not difficult.
 
-<BILD von bestücktem PCB>
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2-Sensors.JPG)
 
 Please note: You will find an area on the board with is labeld as optional. This can be used to connect a Relais with a transistor as a driver. If you use this, the Relais is triggered with the Port A1 of the Arduino.
 
