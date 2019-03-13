@@ -110,20 +110,52 @@ On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 
 Breadboard:
 If you connect the wires direct to a breadboard, connect the DATA-PINS to A3, A4, A7 and A8. The provided sketch expect the sensors on this pins. Please spend the used DATA-Pins a 4.7k Resistor to VCC. (see Shematic LINK)
 
+# Configure TTN (TBD)
+I presume you have a valid account in  "The Things Network." 
+* Login and go to https://console.thethingsnetwork.org/applications 
+* click add application.
+
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/add_application.JPG)
+
+* fill with proper values
+* click "add applicaton", you will see the Application overview
+
+* on the Application overview click "Integrations"
+* click "add integration" and choose "Cayenne"
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/cayenne_integration.JPG)
+* Process ID is "cayenne"
+* Access Key is "default"
+* click "Add integration"
+
+* Click "Payload formats"
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/payload_format.JPG)
+* Choose "Cayenne LPP" for the payload format
+* click "save"
+
+* under your new created Application click "Devices"
+* click "register device"
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/register_device.JPG)
+* you must give a well defined Device ID in lowercase
+* Device EUI and APP KEY will generated automatically
+* click "register"
+
 # The Arduino Sketch (TBD)
 
-Here you can find a working Arduino Sketch (LINK). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
--	Aufzählen….
+Here you can find a working Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node-P2/blob/work/code/JossiTec-P2_DHT11_v1.ino)). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
+* lmic.h
+* hal/hal.h
+* CayenneLPP.h
+* OneWire.h
+* DallasTemperature.h
+* DHT.h
 
-Please replace the DEVEUI, …. with your specific values. You find them on the Settings-Page for the Device in the TTN-Console.
+In the header of the sketch you must replace three values with the values of your configurtion, you find them in "Device Overwiev" in the TTN Console:
+* DEVICE EUI in lsb-Format
+* Application EUI in lsb-Format
+* App-Key in msb-Format
 
+Attention!
 The USB-Typ-B Connector on the PCB-Board only supplies the cuircuit with power. So for uploading the sketch please disconnect the Typ-B-Connector and only connect your PC to the Micro-USB-Connector on the Arduino Pro Micro.
-
-# Configure TTN (TBD)
-DEVEUI…
-Cayenne LPP Format und Integration
-OTAA
-
 
 # Visualize in cayenne (TBD)
 
