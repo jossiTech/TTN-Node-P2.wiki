@@ -9,6 +9,10 @@ I have built a TTN-Node bringing 4x 1-Wire-Channels to screw-terminals. I person
 There is also a connector to plug in a cheap DHT11-Sensor, so you can measure the humidity (and temperature of course) near to the enclosure.
 
 ![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2.JPG)
+From Breadboard to boxed PCB...
+
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/Cayenne_Grafana_example.JPG)
+Visualizing with Cayenne or Grafana
 
 I don´t want this on a breadboard so i have designed a little PCB that fits in a suitable enclosure as you can see on the picture. You can find the EAGLE-Files [here.](https://github.com/jossiTech/TTN-Node-P2/tree/master/Eagle-Files) 
 
