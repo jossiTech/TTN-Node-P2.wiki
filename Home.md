@@ -171,10 +171,12 @@ Then be patient. If the first Data drops in, the fields get visible and the valu
 
 # NodeRed, Influx, Grafana (TBD)
 
-Another very nice alternative is to use NodeRed, InfluxDB and Grafana to visualize your Data. Here is a screenshoot of Grafana.
+Another ****very nice**** alternative is to use NodeRed, InfluxDB and Grafana to visualize your Data. Here is a screenshoot of Grafana.
 
-This Link shows an example of a Grafana Dahboard monitoring 4 diffrent Temperatures and the humidity.
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/Grafana.JPG)
+This is a screenshoot of a Grafana Dahboard monitoring 4 diffrent Temperatures.
 
-To achieve this I have install Node Red, InfluxDB and Grafana in Docker Containers. 
+***
+To achieve this I have install Node Red, InfluxDB and Grafana in Docker Containers.
 Please give me a hint, if you´re interest in a Lab Story how to realize this….
-
+***
