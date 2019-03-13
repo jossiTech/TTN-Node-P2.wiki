@@ -106,6 +106,7 @@ The positions are labeled, it is not difficult.
 
 Please note: You will find an area on the board with is labeld as optional. This can be used to connect a Relais with a transistor as a driver. If you use this, the Relais is triggered with the Port A1 of the Arduino.
 
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2-Sensors-USB-Antenna-closed_b.JPG)
 
 # Connect the Sensors
 
