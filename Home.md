@@ -164,7 +164,7 @@ In the header of the sketch you must replace three values with the values of you
 Attention!
 The USB-Typ-B Connector on the PCB-Board only supplies the cuircuit with power. So for uploading the sketch please disconnect the Typ-B-Connector and only connect your PC to the Micro-USB-Connector on the Arduino Pro Micro.
 
-# Visualize in cayenne (TBD)
+# Visualize in cayenne
 
 Of course you need a account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device. 
 Steps for register you device
