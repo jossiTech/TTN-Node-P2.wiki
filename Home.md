@@ -8,10 +8,10 @@ I have built a TTN-Node bringing 4x 1-Wire-Channels to screw-terminals. I person
 
 There is also a connector to plug in a cheap DHT11-Sensor, so you can measure the humidity (and temperature of course) near to the enclosure.
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/JT-P2.JPG)
 From Breadboard to boxed PCB...
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/Cayenne_Grafana_example.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/Cayenne_Grafana_example.JPG)
 Visualizing with Cayenne or Grafana
 
 I don´t want this on a breadboard so i have designed a little PCB that fits in a suitable enclosure as you can see on the picture. You can find the EAGLE-Files [here.](https://github.com/jossiTech/TTN-Node-P2/tree/master/Eagle-Files) 
@@ -21,7 +21,7 @@ The Node consist of a Arduino Pro Micro (3.3V) and a RFM95W Radio to communicate
 You find the suitable enclosure for the PCB by searching for "strabubox 524"
 I have ordered a few PCBs from [Eurocircuits](https://www.eurocircuits.com/) and a few sets of componentes of my favorite chinese distributer. If you´re interested in the PCB or the PCB with the components and the enclosure you can find it (later, at the End of March) on [Tindie.](https://www.tindie.com/stores/jossitech/)
 
-[Here](https://github.com/jossiTech/TTN-Node-P2/tree/work/code) you can find the sketch that work fine for the board, feel free to use and modify it for your needs.
+[Here](https://github.com/jossiTech/TTN-Node-P2/tree/master/code) you can find the sketch that work fine for the board, feel free to use and modify it for your needs.
 
 I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an the Humidity on Cayenne.
 
@@ -39,7 +39,7 @@ I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an
 * 4.7k Resistor für each Sensor (connect DATA with VCC)
 * Suitable 5V Power Supply
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/breadboard.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/breadboard.JPG)
 
 If you use a breadboard make the following connections:
 
@@ -102,11 +102,11 @@ from DHT11 to Arduino VCC.
 Simple solder the components on the right position of the board.
 The positions are labeled, it is not difficult.
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2-Sensors.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/JT-P2-Sensors.JPG)
 
 Please note: You will find an area on the board with is labeld as optional. This can be used to connect a Relais with a transistor as a driver. If you use this, the Relais is triggered with the Port A1 of the Arduino.
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/JT-P2-Sensors-USB-Antenna-closed_b.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/JT-P2-Sensors-USB-Antenna-closed_b.JPG)
 
 # Connect the Sensors
 
@@ -122,33 +122,33 @@ I presume you have a valid account in  "The Things Network."
 * Login and go to https://console.thethingsnetwork.org/applications 
 * click add application.
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/add_application.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/add_application.JPG)
 
 * fill with proper values
 * click "add applicaton", you will see the Application overview
 
 * on the Application overview click "Integrations"
 * click "add integration" and choose "Cayenne"
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/cayenne_integration.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/cayenne_integration.JPG)
 * Process ID is "cayenne"
 * Access Key is "default"
 * click "Add integration"
 
 * Click "Payload formats"
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/payload_format.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/payload_format.JPG)
 * Choose "Cayenne LPP" for the payload format
 * click "save"
 
 * under your new created Application click "Devices"
 * click "register device"
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/register_device.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/register_device.JPG)
 * you must give a well defined Device ID in lowercase
 * Device EUI and APP KEY will generated automatically
 * click "register"
 
 # The Arduino Sketch
 
-Here you can find a working Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node-P2/blob/work/code/JossiTec-P2_DHT11_v1.ino)). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
+Here you can find a working Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node-P2/blob/master/code/JossiTec-P2_DHT11_v1.ino)). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
 * lmic.h
 * hal/hal.h
 * CayenneLPP.h
@@ -175,7 +175,7 @@ Steps for register you device
 * Choose "The Things Network"
 * Choose "Cayenne LPP"
  
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/Cayenne_settings.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/Cayenne_settings.JPG)
 
 In the settings page..
 * choose an name for the device
@@ -184,7 +184,7 @@ In the settings page..
 
 Then be patient. If the first Data drops in, the fields get visible and the values refresh.
 
-![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/work/images/Cayenne_example.JPG)
+![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/Cayenne_example.JPG)
 
 # NodeRed, Influx, Grafana
 
