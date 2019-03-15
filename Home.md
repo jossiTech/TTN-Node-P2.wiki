@@ -16,14 +16,14 @@ Visualizing with Cayenne or Grafana
 
 I don´t want this on a breadboard so i have designed a little PCB that fits in a suitable enclosure as you can see on the picture. You can find the EAGLE-Files [here.](https://github.com/jossiTech/TTN-Node-P2/tree/master/Eagle-Files) 
 
-The Node consist of a Arduino Pro Micro (3.3V) and a RFM95W Radio to communicate with „The Things Network.“ The RFM95W-Radio-Model use 3.3 Volt, so when using the 3.3 Volt Version of the Arduino Pro Micro no level shifting is necessary.
+The node consist of an Arduino Pro Micro (3.3V) and a RFM95W Radio to communicate with „The Things Network.“ The RFM95W-Radio-Model use 3.3 Volt, so when using the 3.3 Volt Version of the Arduino Pro Micro no level shifting is necessary.
  
 You find the suitable enclosure for the PCB by searching for "strabubox 524"
-I have ordered a few PCBs from [Eurocircuits](https://www.eurocircuits.com/) and a few sets of componentes of my favorite chinese distributer. If you´re interested in the PCB or the PCB with the components and the enclosure you can find it (later, at the End of March) on [Tindie.](https://www.tindie.com/stores/jossitech/)
+I have ordered a few PCBs from [Eurocircuits](https://www.eurocircuits.com/) and a few sets of components of my favorite chinese distributer. If you´re interested in the PCB or the PCB with the components and the enclosure you can find it on [Tindie.](https://www.tindie.com/stores/jossitech/)
 
 [Here](https://github.com/jossiTech/TTN-Node-P2/tree/master/code) you can find the sketch that work fine for the board, feel free to use and modify it for your needs.
 
-I descirbed HERE (add LINK) a straightforward way to visualize 4 Temperatures an the Humidity on Cayenne.
+I descirbed HERE (add LINK) a straightforward way to visualize 4 temperatures and the humidity on Cayenne.
 
 
 
@@ -110,12 +110,12 @@ Please note: You will find an area on the board with is labeld as optional. This
 
 # Connect the Sensors
 
-On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 connectors are available for connect 4 1-Wire-Busses. Because of the identification of the diffrent sensors it might be a good idea to connect only one Device to each bus, in most cases the possibility to connect 4 devices is enough.
+On a 1-Wire Bus you can basically connect serveral 1-Wire-Devices. On the PCB 4 connectors are available for connect 4 1-Wire-Busses. Because of the identification of the different sensors it might be a good idea to connect only one Device to each bus, in most cases the possibility to connect 4 devices is enough.
 
 18B20-Temperature-Devices are available with 1-3 meters of connection cable. Typically they have 3 wires: VCC, GND and DATA. On the PCB the connectors have labels, so it is easy to connect.
 
 Breadboard:
-If you connect the wires direct to a breadboard, connect the DATA-PINS to A3, A4, A7 and A8. The provided sketch expect the sensors on this pins. Please spend the used DATA-Pins a 4.7k Resistor to VCC. (see Shematic LINK)
+If you connect the wires directly to a breadboard, connect the DATA-PINS to A3, A4, A7 and A8. The provided sketch expect the sensors on this pins. Please spend the used DATA-Pins a 4.7k Resistor to VCC. (see Shematic LINK)
 
 # Configure TTN
 I presume you have a valid account in  "The Things Network." 
@@ -148,7 +148,7 @@ I presume you have a valid account in  "The Things Network."
 
 # The Arduino Sketch
 
-Here you can find a working Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node-P2/blob/master/code/JossiTec-P2_DHT11_v1.ino)). You should verify that you have install the nessesary libraries in your Arduino IDE Environment:
+Here you can find a Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node-P2/blob/master/code/JossiTec-P2_DHT11_v1.ino)). You should verify that you have installed the nessesary libraries in your Arduino IDE Environment:
 * lmic.h
 * hal/hal.h
 * CayenneLPP.h
@@ -166,8 +166,8 @@ The USB-Typ-B Connector on the PCB-Board only supplies the cuircuit with power. 
 
 # Visualize in cayenne
 
-Of course you need a account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device. 
-Steps for register you device
+Of course you need an account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device. 
+Steps for register your device
 
 * click "Add new..."
 * Choose "Device/Widget"
@@ -178,11 +178,11 @@ Steps for register you device
 ![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/Cayenne_settings.JPG)
 
 In the settings page..
-* choose an name for the device
+* choose a name for the device
 * Give the DeviceEUI (you find it in the TTN-Console under the Device overview)
 * Click "Add Device" 
 
-Then be patient. If the first Data drops in, the fields get visible and the values refresh.
+Then be patient. When the first data drops in, the fields get visible and the values refresh.
 
 ![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/Cayenne_example.JPG)
 
@@ -194,6 +194,6 @@ Another ****very nice**** alternative is to use NodeRed, InfluxDB and Grafana to
 This is a screenshoot of a Grafana Dahboard monitoring 4 diffrent Temperatures.
 
 ***
-To achieve this I have install Node Red, InfluxDB and Grafana in Docker Containers.
-Please give me a hint, if you´re interest in a Lab Story how to realize this….
+To achieve this I have installed Node Red, InfluxDB and Grafana in Docker Containers.
+Please give me a hint, if you´re interested in a Lab Story how to realize this….
 ***
