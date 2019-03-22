@@ -129,6 +129,8 @@ I presume you have a valid account in  "The Things Network."
 
 * on the Application overview click "Integrations"
 * click "add integration" and choose "Cayenne"
+
+    _just see, that they have change the point to "myDevices", just choose this instead of "Cayenne", rest is the same..._
 ![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/cayenne_integration.JPG)
 * Process ID is "cayenne"
 * Access Key is "default"
