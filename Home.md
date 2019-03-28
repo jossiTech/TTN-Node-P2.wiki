@@ -148,7 +148,7 @@ I presume you have a valid account in  "The Things Network."
 * Device EUI and APP KEY will generated automatically
 * click "register"
 
-# The Arduino Sketch
+# The Arduino Sketch / the Arduino IDE
 
 Here you can find a Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node-P2/blob/master/code/JossiTec-P2_DHT11_v1.ino)). You should verify that you have installed the nessesary libraries in your Arduino IDE Environment:
 * lmic.h
@@ -158,7 +158,7 @@ Here you can find a Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node
 * DallasTemperature.h
 * DHT.h
 
-In the Arduino IDE (Tools / Board) you must select the board "Adafruit Feather 32U4". Perhaps it is nessesary to add "https://adafruit.github.io/arduino-board-index/package_adafruit_index.json" under "Additional boards manger URL´s" in "File / Preferences." 
+Perhaps it is nessesary to add "https://adafruit.github.io/arduino-board-index/package_adafruit_index.json" under "Additional boards manager URL´s" in "File / Preferences" and then install the package "Adafruit AVR Boards" under Tools / Board... / Boardmanager. Then you must select the board "Adafruit Feather 32U4" under "Tools / Boards"
 
 In the header of the sketch you must replace three values with the values of your configurtion, you find them in "Device Overwiev" in the TTN Console:
 * DEVICE EUI in lsb-Format
