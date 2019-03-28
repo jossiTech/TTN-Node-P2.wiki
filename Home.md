@@ -158,6 +158,8 @@ Here you can find a Arduino Sketch ([LINK](https://github.com/jossiTech/TTN-Node
 * DallasTemperature.h
 * DHT.h
 
+In the Arduino IDE (Tools / Board) you must select the board "Adafruit Feather 32U4". Perhaps it is nessesary to add "https://adafruit.github.io/arduino-board-index/package_adafruit_index.json" under "Additional boards manger URL´s" in "File / Preferences." 
+
 In the header of the sketch you must replace three values with the values of your configurtion, you find them in "Device Overwiev" in the TTN Console:
 * DEVICE EUI in lsb-Format
 * Application EUI in lsb-Format
