@@ -32,7 +32,7 @@ I descirbed HERE (add LINK) a straightforward way to visualize 4 temperatures an
 
 ## Required:
 * Breadboard
-* Arduino Pro Micro 3.3V (Link Quelle)
+* Arduino Pro Micro 3.3V
 * RFM95W with soldered wires (RFM95W don‘t fit basically on a breadboard)
 * Anntenna soldered on RFM95W (don‘t power up without connnected antenna.
 * One or more 18B20 Temperature-Sensors
@@ -93,8 +93,8 @@ from DHT11 to Arduino VCC.
 # Using a PCB
 
 ## Required:
-* Ready to solder PCB (LINK TINDIE)
-* Arduino Pro Micro 3.3V (Link Quelle)
+* Ready to solder PCB [(Tindie)](https://www.tindie.com/products/jossitech/lorawan-the-things-network-node-4-channels/)
+* Arduino Pro Micro 3.3V ([(Example Distribution)](https://www.aliexpress.com/item/Free-Shipping-New-Pro-Micro-for-arduino-ATmega32U4-5V-16MHz-Module-with-2-row-pin-header/1871481789.html?ws_ab_test=searchweb0_0,searchweb201602_6_10065_10068_10547_319_317_10548_10696_10084_453_10083_454_10618_10304_10307_10820_10821_537_10302_536_10843_10059_10884_10887_321_322_10103,searchweb201603_35,ppcSwitch_0&algo_expid=890fa0d2-9b45-438b-8f1c-1766114ff951-0&algo_pvid=890fa0d2-9b45-438b-8f1c-1766114ff951&transAbTest=ae803_4)
 * RFM95W
 * Antenna with SMA-Connector
 * Enclosure strabubox 154
